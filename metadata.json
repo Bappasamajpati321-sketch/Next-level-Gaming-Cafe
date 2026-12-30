@@ -1,0 +1,8 @@
+{
+  "name": "Next Level Gaming & Food Cafe",
+  "description": "Billing, live session timer, snack bar inventory, shift reports, and financial management POS for Next Level Gaming & Food Cafe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
